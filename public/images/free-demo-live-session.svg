@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="fd_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="50%" stop-color="#111a30"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="fd_g1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fd_g2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fd_grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#fd_bg)"/>
+  <rect width="1280" height="720" fill="url(#fd_grid)"/>
+  <circle cx="240" cy="240" r="300" fill="url(#fd_g1)"/>
+  <circle cx="1040" cy="480" r="300" fill="url(#fd_g2)"/>
+  <text x="640" y="90" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-0.8">Free 60-Minute Live Demo Class</text>
+  <text x="640" y="128" text-anchor="middle" fill="#94a3b8" font-size="19" font-weight="500">Preview our teaching style live before enrolling — Zero commitment required</text>
+  
+    <rect x="80" y="220" width="250" height="300" rx="20" fill="#0c233a" stroke="#38bdf8" stroke-width="2.3"/>
+    <text x="205" y="276" text-anchor="middle" fill="#7dd3fc" font-size="14" font-weight="800">MIN 00–15</text>
+    <text x="205" y="320" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Live Architecture</text>
+    <text x="205" y="350" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Walkthrough</text>
+    <text x="205" y="405" text-anchor="middle" fill="#cbd5e1" font-size="15">Real industry roles</text>
+    <text x="205" y="435" text-anchor="middle" fill="#cbd5e1" font-size="15">&amp; hiring expectations</text>
+
+    <rect x="370" y="220" width="250" height="300" rx="20" fill="#0f2042" stroke="#3b82f6" stroke-width="2.3"/>
+    <text x="495" y="276" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="800">MIN 15–35</text>
+    <text x="495" y="320" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Live Coding</text>
+    <text x="495" y="350" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">RAG Demo</text>
+    <text x="495" y="405" text-anchor="middle" fill="#cbd5e1" font-size="15">Build a grounded</text>
+    <text x="495" y="435" text-anchor="middle" fill="#cbd5e1" font-size="15">AI app from scratch</text>
+
+    <rect x="660" y="220" width="250" height="300" rx="20" fill="#181c45" stroke="#6366f1" stroke-width="2.3"/>
+    <text x="785" y="276" text-anchor="middle" fill="#c7d2fe" font-size="14" font-weight="800">MIN 35–50</text>
+    <text x="785" y="320" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Roadmap &amp;</text>
+    <text x="785" y="350" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Project Review</text>
+    <text x="785" y="405" text-anchor="middle" fill="#cbd5e1" font-size="15">Fresher vs working</text>
+    <text x="785" y="435" text-anchor="middle" fill="#cbd5e1" font-size="15">professional paths</text>
+
+    <rect x="950" y="220" width="250" height="300" rx="20" fill="#0c2924" stroke="#10b981" stroke-width="2.3"/>
+    <text x="1075" y="276" text-anchor="middle" fill="#6ee7b7" font-size="14" font-weight="800">MIN 50–60</text>
+    <text x="1075" y="320" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Open Live</text>
+    <text x="1075" y="350" text-anchor="middle" fill="#fff" font-size="22" font-weight="800">Q&amp;A Session</text>
+    <text x="1075" y="405" text-anchor="middle" fill="#cbd5e1" font-size="15">English, Telugu &amp;</text>
+    <text x="1075" y="435" text-anchor="middle" fill="#cbd5e1" font-size="15">Hindi doubts cleared</text>
+    
+  <rect x="64" y="612" width="1152" height="60" rx="14" fill="#101a2f" stroke="#334155" stroke-width="1.5"/>
+  <text x="640" y="648" text-anchor="middle" fill="#cbd5e1" font-size="15" font-weight="700">Register free  ·  Timings shared on call / WhatsApp (+91 99515 99922)</text>
+</svg>

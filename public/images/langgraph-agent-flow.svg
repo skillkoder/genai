@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#60a5fa"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#818cf8"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#fbbf24"/>
+    </marker>
+    <marker id="arrowEmerald" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 8.5 5 L 0 8.5 z" fill="#34d399"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+  <circle cx="320" cy="240" r="280" fill="url(#glowBlue)"/>
+  <circle cx="1020" cy="460" r="280" fill="url(#glowEmerald)"/>
+
+  <!-- Header -->
+  <text x="640" y="76" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800" letter-spacing="-0.8">LangGraph Stateful Agentic AI Flow</text>
+  <text x="640" y="110" text-anchor="middle" fill="#94a3b8" font-size="18" font-weight="500">Branching orchestration with bounded retries, safe tools, human approval &amp; full LangSmith tracing</text>
+
+  <!-- Node 1: User Request -->
+  <rect x="64" y="290" width="168" height="106" rx="16" fill="#111d36" stroke="#3b82f6" stroke-width="2.2"/>
+  <text x="148" y="335" text-anchor="middle" fill="#bfdbfe" font-size="13" font-weight="700" letter-spacing="0.8">INPUT</text>
+  <text x="148" y="365" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="700">User Request</text>
+
+  <!-- Node 2: Planner Agent -->
+  <rect x="292" y="268" width="206" height="150" rx="18" fill="#142347" stroke="#60a5fa" stroke-width="2.5"/>
+  <rect x="330" y="286" width="130" height="26" rx="13" fill="#2563eb" fill-opacity="0.28"/>
+  <text x="395" y="304" text-anchor="middle" fill="#93c5fd" font-size="12" font-weight="700">STATE + MEMORY</text>
+  <text x="395" y="346" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="800">Planner Agent</text>
+  <text x="395" y="376" text-anchor="middle" fill="#cbd5e1" font-size="14">Breaks goal into steps</text>
+  <text x="395" y="396" text-anchor="middle" fill="#cbd5e1" font-size="14">&amp; validates tool schemas</text>
+
+  <!-- Tool Execution Cluster -->
+  <rect x="556" y="182" width="234" height="320" rx="20" fill="#161b3a" stroke="#6366f1" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="673" y="214" text-anchor="middle" fill="#c7d2fe" font-size="14" font-weight="700" letter-spacing="0.8">TOOL EXECUTION CLUSTER</text>
+
+  <rect x="580" y="236" width="186" height="68" rx="12" fill="#1e2452" stroke="#818cf8" stroke-width="1.6"/>
+  <text x="673" y="267" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">Read-Only SQL</text>
+  <text x="673" y="288" text-anchor="middle" fill="#a5b4fc" font-size="12">Scoped queries &amp; timeouts</text>
+
+  <rect x="580" y="322" width="186" height="68" rx="12" fill="#1e2452" stroke="#818cf8" stroke-width="1.6"/>
+  <text x="673" y="353" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">Web &amp; RAG Search</text>
+  <text x="673" y="374" text-anchor="middle" fill="#a5b4fc" font-size="12">Hybrid BM25 + Vectors</text>
+
+  <rect x="580" y="408" width="186" height="68" rx="12" fill="#1e2452" stroke="#818cf8" stroke-width="1.6"/>
+  <text x="673" y="439" text-anchor="middle" fill="#ffffff" font-size="17" font-weight="700">MCP / CRM APIs</text>
+  <text x="673" y="460" text-anchor="middle" fill="#a5b4fc" font-size="12">Typed JSON tool contracts</text>
+
+  <!-- Node 4: Human Approval Gate (Diamond) -->
+  <polygon points="932,260 1018,343 932,426 846,343" fill="#2b2112" stroke="#f59e0b" stroke-width="2.6"/>
+  <text x="932" y="329" text-anchor="middle" fill="#fde68a" font-size="12" font-weight="700" letter-spacing="0.6">SAFETY GATE</text>
+  <text x="932" y="353" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">Human</text>
+  <text x="932" y="373" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="800">Approval</text>
+
+  <!-- Node 5: Verified Action & Trace -->
+  <rect x="1064" y="256" width="166" height="174" rx="18" fill="#0d2a24" stroke="#10b981" stroke-width="2.5"/>
+  <text x="1147" y="294" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="700" letter-spacing="0.7">OBSERVABILITY</text>
+  <text x="1147" y="330" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="800">Execute &amp;</text>
+  <text x="1147" y="355" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="800">Trace</text>
+  <text x="1147" y="388" text-anchor="middle" fill="#a7f3d0" font-size="13">LangSmith Logs</text>
+  <text x="1147" y="408" text-anchor="middle" fill="#a7f3d0" font-size="13">Verified Output</text>
+
+  <!-- Arrows -->
+  <line x1="232" y1="343" x2="286" y2="343" stroke="#60a5fa" stroke-width="2.8" marker-end="url(#arrowBlue)"/>
+  <line x1="498" y1="343" x2="550" y2="343" stroke="#818cf8" stroke-width="2.8" marker-end="url(#arrowIndigo)"/>
+  <line x1="790" y1="343" x2="840" y2="343" stroke="#fbbf24" stroke-width="2.8" marker-end="url(#arrowAmber)"/>
+  <line x1="1018" y1="343" x2="1058" y2="343" stroke="#34d399" stroke-width="2.8" marker-end="url(#arrowEmerald)"/>
+
+  <!-- Feedback Retry Loop (Tool Cluster -> Planner Agent) -->
+  <path d="M 673 502 L 673 560 L 395 560 L 395 424" fill="none" stroke="#818cf8" stroke-width="2.4" stroke-dasharray="8 5" marker-end="url(#arrowIndigo)"/>
+  <rect x="444" y="542" width="180" height="34" rx="17" fill="#1e2452" stroke="#6366f1" stroke-width="1.5"/>
+  <text x="534" y="564" text-anchor="middle" fill="#e0e7ff" font-size="13" font-weight="700">Observe &amp; Retry (Step Cap)</text>
+
+  <!-- Guardrails Footer Strip -->
+  <rect x="64" y="618" width="1166" height="62" rx="14" fill="#101a2f" stroke="#334155" stroke-width="1.5"/>
+  <text x="150" y="654" text-anchor="middle" fill="#93c5fd" font-size="14" font-weight="700">✓ Max-Step Loop Cap</text>
+  <text x="415" y="654" text-anchor="middle" fill="#c4b5fd" font-size="14" font-weight="700">✓ Token &amp; Cost Budget</text>
+  <text x="685" y="654" text-anchor="middle" fill="#fde68a" font-size="14" font-weight="700">✓ Pause for High-Impact Actions</text>
+  <text x="990" y="654" text-anchor="middle" fill="#6ee7b7" font-size="14" font-weight="700">✓ Full Audit Trace (LangSmith)</text>
+</svg>

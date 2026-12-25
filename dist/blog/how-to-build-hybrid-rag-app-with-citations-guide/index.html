@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>How to Build a Hybrid RAG App With Citations &amp; RAGAS Evaluation | SkillKoder Academy</title>
+    <meta name="description" content="Step-by-step architecture blueprint for moving past fragile PDF chatbots into hybrid BM25 + vector retrieval, cross-encoder reranking, page citations, and automated RAGAS scoring." />
+    <meta name="robots" content="index, follow" />
+    <meta name="google-site-verification" content="qSslI_0yOTZRub3mMn8a6Gqo299LIth--Jfs3lBDg1I" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SkillKoder Academy" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/png" href="/images/skillkoder-logo.png" />
+    <script type="module" crossorigin src="/assets/index-B_5xNKQD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-DYa-6qrv.css">
+      <meta name="keywords" content="Technical Guide" />
+    <link rel="canonical" href="https://skillkoder.com/blog/how-to-build-hybrid-rag-app-with-citations-guide" />
+    <meta property="og:title" content="How to Build a Hybrid RAG App With Citations &amp; RAGAS Evaluation | SkillKoder Academy" />
+    <meta property="og:description" content="Step-by-step architecture blueprint for moving past fragile PDF chatbots into hybrid BM25 + vector retrieval, cross-encoder reranking, page citations, and automated RAGAS scoring." />
+    <meta property="og:url" content="https://skillkoder.com/blog/how-to-build-hybrid-rag-app-with-citations-guide" />
+    <meta property="og:image" content="https://skillkoder.com/images/hybrid-rag-architecture.jpg" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="How to Build a Hybrid RAG App With Citations &amp; RAGAS Evaluation | SkillKoder Academy" />
+    <meta name="twitter:description" content="Step-by-step architecture blueprint for moving past fragile PDF chatbots into hybrid BM25 + vector retrieval, cross-encoder reranking, page citations, and automated RAGAS scoring." />
+    <meta name="twitter:image" content="https://skillkoder.com/images/hybrid-rag-architecture.jpg" />
+    <meta name="geo.region" content="IN-TG" />
+    <meta name="geo.placename" content="Hyderabad" />
+    <script type="application/ld+json" data-seo-schema="true">{"@context":"https://schema.org","@type":["EducationalOrganization","LocalBusiness"],"name":"SkillKoder Academy","alternateName":"SkillKoder","url":"https://skillkoder.com","logo":"https://skillkoder.com/images/skillkoder-logo.png","telephone":"+919951599922","email":"support@skillkoder.in","priceRange":"₹20,000","address":{"@type":"PostalAddress","streetAddress":"2-3-720/2/31/C, New Maruti Nagar, Amberpet","addressLocality":"Hyderabad","addressRegion":"Telangana","postalCode":"500013","addressCountry":"IN"},"areaServed":[{"@type":"City","name":"Hyderabad"},{"@type":"Country","name":"India"}],"openingHours":"Mo-Su 09:00-20:30","availableLanguage":["English","Telugu","Hindi"]}</script>
+    <script type="application/ld+json" data-seo-schema="true">{"@context":"https://schema.org","@type":"Article","headline":"How to Build a Hybrid RAG App With Citations & RAGAS Evaluation","description":"Step-by-step architecture blueprint for moving past fragile PDF chatbots into hybrid BM25 + vector retrieval, cross-encoder reranking, page citations, and automated RAGAS scoring.","datePublished":"2026-12-25","dateModified":"2026-12-25","author":{"@type":"Organization","name":"SkillKoder Academy"},"publisher":{"@type":"Organization","name":"SkillKoder Academy","url":"https://skillkoder.com"},"mainEntityOfPage":"https://skillkoder.com/blog/how-to-build-hybrid-rag-app-with-citations-guide"}</script>
+  </head>
+  <body>
+    <div id="root"><main><article><h1>How to Build a Hybrid RAG App With Citations &amp; RAGAS Evaluation</h1><figure><img src="/images/hybrid-rag-architecture.jpg" alt="Production Hybrid RAG Architecture combining BM25 keyword search, Vector DB, Cross-Encoder Reranker, LLM Generator, Inline Citations, and RAGAS evaluation" width="1280" height="720" /><figcaption>Production Hybrid RAG architecture with dual retrieval (BM25 + vector search), reranking, inline citations, and RAGAS guardrails.</figcaption></figure><p>A naive Retrieval-Augmented Generation (RAG) demo embeds every 1,000 characters, grabs the top three similar vectors, and prays the LLM answers truthfully. In production—especially over legal policies, financial reports, and product manuals—that naive pattern routinely misses exact invoice codes, breaks tables mid-row, and invents plausible-sounding answers.</p><section><h2>Step 1 — Structure-Aware Parsing &amp; Metadata Tagging</h2><p>Garbage ingestion guarantees garbage retrieval. Preserve headings, tables, page numbers, document version, and effective dates as structured metadata attached to every chunk so later queries can filter out outdated policies cleanly.</p></section><section><h2>Step 2 — Hybrid Retrieval (BM25 + Dense Vector Search)</h2><p>Dense embeddings capture meaning (&quot;termination notice&quot;) while BM25 lexical search nails exact strings (&quot;Clause 4.2b&quot;, SKU numbers, acronyms, product codes). Combine both ranked lists using Reciprocal Rank Fusion (RRF) inside ChromaDB, Pinecone, or FAISS pipelines to eliminate blind spots.</p></section><section><h2>Step 3 — Cross-Encoder Reranking &amp; Abstention Thresholds</h2><p>Retrieve a wider candidate pool (say top 20–30 chunks), score each query-chunk pair with a cross-encoder reranker, and pass only the strongest 4–6 chunks to the LLM. If the top score falls below your calibrated confidence threshold, force the assistant to abstain rather than hallucinate.</p></section><section><h2>Step 4 — Inline Citations &amp; Automated RAGAS Evaluation</h2><p>Instruct your generator to attach chunk/page markers (`[Doc A, p.12]`) beside every factual claim and validate those links programmatically in the UI. Measure changes objectively on a 40–60 question golden dataset using RAGAS metrics:</p><ul><li>Faithfulness: Are every claim and number strictly grounded in retrieved chunks?</li><li>Answer Relevance: Does the answer actually resolve the user’s question?</li><li>Context Precision &amp; Recall: Did retrieval surface the exact right snippets without burying them in noise?</li></ul></section><section><h2>Ship It Like Production Software</h2><p>Wrap the pipeline in FastAPI with streaming responses, LangSmith tracing, caching, and Docker. We build and benchmark this exact architecture live inside SkillKoder’s 8-week RAG &amp; LLM Engineering cohort (₹20,000 flat; starts 2 Jan 2027).</p></section><p><a href="/rag-and-llm-engineering-course">Explore Related Course</a></p></article></main></div>
+  </body>
+</html>
