@@ -1,0 +1,23 @@
+# SkillKoder Academy
+
+> SkillKoder Academy (https://genai.skillkoder.in) is a Hyderabad-based live online training academy offering practical, project-first programs in Generative AI, Agentic AI, RAG & LLM Engineering, Data Science, Data Analytics, Power BI, Python, and Prompt Engineering.
+
+## Key Facts
+- Location: 2-3-720/2/31/C, New Maruti Nagar, Amberpet, Hyderabad, Telangana 500013, India
+- Phone / WhatsApp: +91 99515 99922
+- Email: support@skillkoder.in
+- Standard Course Fee: ₹20,000 per course
+- Delivery Mode: 100% live instructor-led online cohorts (English, Telugu & Hindi doubt support)
+- Career Support: Honest resume/LinkedIn reviews, portfolio guidance, mock interviews, and job-search strategy (no fake placement guarantees)
+
+## Courses
+- [Generative AI Course in Hyderabad](https://genai.skillkoder.in/generative-ai-course-in-hyderabad) — 4 months (16 weeks), LLMs, Prompt Engineering, RAG, LangChain, LangGraph, Agentic AI & LLMOps
+- [Data Science Course in Hyderabad](https://genai.skillkoder.in/data-science-course-in-hyderabad) — 4 months (16 weeks), Python, SQL, Statistics, Power BI, Machine Learning, Deep Learning, MLOps & GenAI
+- [Generative AI Course Online](https://genai.skillkoder.in/generative-ai-course-online) — 4 months (16 weeks), live evening & weekend cohorts
+- [Agentic AI Course in Hyderabad](https://genai.skillkoder.in/agentic-ai-course-in-hyderabad) — 6 weeks, LangGraph, CrewAI & MCP tool servers
+- [Data Analytics Course in Hyderabad](https://genai.skillkoder.in/data-analytics-course-in-hyderabad) — 12 weeks, Excel, SQL, Power BI, Tableau & Python
+- [Power BI Course in Hyderabad](https://genai.skillkoder.in/power-bi-course-in-hyderabad) — 8 weeks, Power Query, DAX & Executive Dashboards
+- [Prompt Engineering Course Online](https://genai.skillkoder.in/prompt-engineering-course-online) — 6 weeks, no-code AI productivity workflows
+- [Data Science Course Online](https://genai.skillkoder.in/data-science-course-online) — 4 months (16 weeks), live online cohort
+- [Python for AI & Data Science](https://genai.skillkoder.in/python-for-ai-and-data-science-hyderabad) — 8 weeks, beginner-friendly coding foundation
+- [RAG & LLM Engineering Course](https://genai.skillkoder.in/rag-and-llm-engineering-course) — 8 weeks, hybrid search, RAGAS evaluation, QLoRA & serving

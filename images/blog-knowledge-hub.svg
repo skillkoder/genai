@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bh_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="50%" stop-color="#111a30"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <radialGradient id="bh_g1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bh_g2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="bh_grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="720" fill="url(#bh_bg)"/>
+  <rect width="1280" height="720" fill="url(#bh_grid)"/>
+  <circle cx="240" cy="240" r="300" fill="url(#bh_g1)"/>
+  <circle cx="1040" cy="480" r="300" fill="url(#bh_g2)"/>
+  <text x="640" y="90" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="800" letter-spacing="-0.8">SkillKoder Knowledge &amp; Guides Hub</text>
+  <text x="640" y="128" text-anchor="middle" fill="#94a3b8" font-size="19" font-weight="500">10 deep, practical articles covering AI engineering, Data Science &amp; interview prep</text>
+  
+    <rect x="90" y="200" width="530" height="170" rx="20" fill="#0f2042" stroke="#3b82f6" stroke-width="2.2"/>
+    <text x="130" y="246" fill="#93c5fd" font-size="13" font-weight="800">ROADMAPS &amp; FEES</text>
+    <text x="130" y="286" fill="#fff" font-size="22" font-weight="800">Data Science vs GenAI Guides</text>
+    <text x="130" y="322" fill="#cbd5e1" font-size="15">Fee breakdowns, non-IT Python path &amp; comparisons</text>
+
+    <rect x="660" y="200" width="530" height="170" rx="20" fill="#181c45" stroke="#6366f1" stroke-width="2.2"/>
+    <text x="700" y="246" fill="#c7d2fe" font-size="13" font-weight="800">TECHNICAL BLUEPRINTS</text>
+    <text x="700" y="286" fill="#fff" font-size="22" font-weight="800">Hybrid RAG &amp; Agentic AI</text>
+    <text x="700" y="322" fill="#cbd5e1" font-size="15">BM25 + Vectors, RAGAS, Prompting frameworks</text>
+
+    <rect x="90" y="400" width="530" height="170" rx="20" fill="#211847" stroke="#8b5cf6" stroke-width="2.2"/>
+    <text x="130" y="446" fill="#ddd6fe" font-size="13" font-weight="800">PORTFOLIO PROJECTS</text>
+    <text x="130" y="486" fill="#fff" font-size="22" font-weight="800">6 Hiring-Ready AI Builds</text>
+    <text x="130" y="522" fill="#cbd5e1" font-size="15">Skip generic PDF chatbots — build real systems</text>
+
+    <rect x="660" y="400" width="530" height="170" rx="20" fill="#0c2924" stroke="#10b981" stroke-width="2.2"/>
+    <text x="700" y="446" fill="#6ee7b7" font-size="13" font-weight="800">INTERVIEW PREP</text>
+    <text x="700" y="486" fill="#fff" font-size="22" font-weight="800">SQL &amp; Power BI Questions</text>
+    <text x="700" y="522" fill="#cbd5e1" font-size="15">Window functions, JOIN traps, DAX &amp; RLS</text>
+    
+  <rect x="64" y="612" width="1152" height="60" rx="14" fill="#101a2f" stroke="#334155" stroke-width="1.5"/>
+  <text x="640" y="648" text-anchor="middle" fill="#cbd5e1" font-size="15" font-weight="700">genai.skillkoder.in/blog  ·  Updated for 2027 hiring expectations</text>
+</svg>
